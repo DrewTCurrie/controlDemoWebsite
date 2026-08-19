@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+**/__pycache__
+**/*.pyc
+.venv
+.git
+frontend/.vite
+*.mp4
+*.gif
+backend/static

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.gif
+.vite/
+.DS_Store
+backend/static/
